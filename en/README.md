@@ -11,10 +11,10 @@
 </p>
 
 
-Cloud fundamentals with AWS, Google Cloud, Azure and DigitalOcean. Not a service catalog: the path from the image and the database to an account that bills at the end of the month.
+Cloud fundamentals with AWS, Google Cloud, Azure and DigitalOcean. The path from the image and the database to an account that bills at the end of the month.
 
 <p align="center">
-  [![Preview](https://img.shields.io/badge/Pensar_Bem-preview-009739?style=for-the-badge)](https://www.pensarbem.com.br/cloud-one)
+  <a href="https://www.pensarbem.com.br/cloud-one"><img src="https://img.shields.io/badge/Preview-Pensar_Bem-009739?style=for-the-badge" alt="Preview"></a>
 </p>
 
 ## Architecture
@@ -36,7 +36,7 @@ This title teaches the tool in the environment itself — the shell, the pipelin
 
 
 
-Portuguese sources live in [`pt/`](../pt/). Chapter folders follow the book; `projeto-final/`, when present, is the system at the last chapter.
+Portuguese sources are in [`pt/`](../pt/). `capitulos/` follows the book. `projeto-final/`, if it's there, is the system at the last chapter.
 
 ## How this book connects
 

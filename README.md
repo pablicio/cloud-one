@@ -11,10 +11,10 @@
 </p>
 
 
-Fundamentos de nuvem com AWS, Google Cloud, Azure e DigitalOcean. Não é um catálogo de serviços: é o caminho da imagem e do banco até uma conta que cobra no fim do mês.
+Fundamentos de nuvem com AWS, Google Cloud, Azure e DigitalOcean. O caminho da imagem e do banco até uma conta que cobra no fim do mês.
 
 <p align="center">
-  [![Prévia e compra](https://img.shields.io/badge/Pensar_Bem-prévia_e_compra-009739?style=for-the-badge)](https://www.pensarbem.com.br/cloud-one)
+  <a href="https://www.pensarbem.com.br/cloud-one"><img src="https://img.shields.io/badge/Prévia-Pensar_Bem-009739?style=for-the-badge" alt="Prévia e compra"></a>
 </p>
 
 ## Arquitetura

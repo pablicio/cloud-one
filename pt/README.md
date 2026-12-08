@@ -7,7 +7,7 @@
 </p>
 
 
-Fundamentos de nuvem com AWS, Google Cloud, Azure e DigitalOcean. Não é um catálogo de serviços: é o caminho da imagem e do banco até uma conta que cobra no fim do mês.
+Fundamentos de nuvem com AWS, Google Cloud, Azure e DigitalOcean. O caminho da imagem e do banco até uma conta que cobra no fim do mês.
 
 ```mermaid
 flowchart LR
